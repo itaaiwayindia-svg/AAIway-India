@@ -1,0 +1,197 @@
+/* Sticky editorial header, desktop navigation, and full-height mobile drawer */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  height: var(--header-height);
+  background-color: color-mix(in oklch, var(--background) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: var(--foreground);
+}
+
+.logo {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.2vw, 32px);
+}
+
+.navLink {
+  position: relative;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.navLink:hover,
+.navLink:focus-visible {
+  color: var(--foreground);
+}
+
+.navLinkActive {
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.navLinkActive::after {
+  opacity: 0.9;
+  background-color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.menuBtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.menuBtn:hover,
+.menuBtn:focus-visible {
+  background-color: var(--secondary);
+  border-color: var(--border-strong);
+}
+
+.menuIcon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 18px;
+  height: 18px;
+}
+
+.menuLine {
+  display: block;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform-origin: center;
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+.menuBtnOpen .menuLine:first-child {
+  transform: translateY(3.25px) rotate(45deg);
+}
+
+.menuBtnOpen .menuLine:last-child {
+  transform: translateY(-3.25px) rotate(-45deg);
+}
+
+/* ---------- Mobile Drawer ---------- */
+
+.drawerBackdrop {
+  position: fixed;
+  inset: var(--header-height) 0 0 0;
+  z-index: var(--z-drawer);
+  background-color: var(--background);
+  border-top: 1px solid var(--border);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.drawerInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100dvh - var(--header-height));
+  padding-block: 28px 40px;
+  gap: 32px;
+}
+
+.drawerList {
+  border-top: 1px solid var(--border);
+}
+
+.drawerItem {
+  border-bottom: 1px solid var(--border);
+}
+
+.drawerLink {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 18px;
+  color: var(--foreground);
+}
+
+.drawerLinkActive {
+  color: var(--primary);
+}
+
+.drawerNum {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--muted-foreground);
+}
+
+.drawerFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.drawerMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (max-width: 960px) {
+  .nav {
+    display: none;
+  }
+
+  .menuBtn {
+    display: inline-flex;
+  }
+}

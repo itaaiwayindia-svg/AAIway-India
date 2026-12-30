@@ -1,0 +1,50 @@
+/* Styling wrappers for migrated WordPress HTML blocks */
+
+.root {
+  width: 100%;
+  max-width: 74ch;
+}
+
+.wide {
+  max-width: none;
+}
+
+/* Prevent narrow legacy WordPress wrapper widths from squishing paragraphs */
+.root :where(p, div, section, article, ul, ol, blockquote) {
+  max-width: 100%;
+}
+
+.root img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  cursor: zoom-in;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+
+.root img:hover {
+  opacity: 0.92;
+}
+
+.root figure {
+  margin-block: 28px;
+}
+
+.root figcaption {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--muted-foreground);
+}
+
+.root iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-block: 24px;
+}

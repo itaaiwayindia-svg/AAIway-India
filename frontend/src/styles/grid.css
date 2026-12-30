@@ -1,0 +1,176 @@
+/* 12-column architectural grid, section spacing, hairline dividers, and responsive collapse */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max) + (var(--gutter) * 2));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-space);
+  border-top: 1px solid var(--border);
+}
+
+.section-first {
+  border-top: 0;
+}
+
+.section-tight {
+  padding-block: clamp(48px, 6vw, 96px);
+}
+
+.section-inverted {
+  background-color: var(--footer-bg);
+  color: var(--footer-fg);
+  border-top: 1px solid var(--footer-border);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border);
+}
+
+.divider-strong {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-strong);
+}
+
+/* ---------- 12-Column Grid ---------- */
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: var(--grid-gap);
+}
+
+.grid-12-tight {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: 12px;
+}
+
+/* Standard section head sitting on the 12-column grid */
+.section-head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: 16px;
+  align-items: end;
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+
+.section-head-meta {
+  grid-column: 1 / span 3;
+  align-self: start;
+  padding-top: 6px;
+}
+
+.section-head-main {
+  grid-column: 4 / span 9;
+}
+
+.section-head-main-narrow {
+  grid-column: 4 / span 7;
+}
+
+/* Standard list row sitting on the 12-column grid with 1px hairline dividers */
+.row-list {
+  border-top: 1px solid var(--border);
+}
+
+.row-item {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  row-gap: 12px;
+  align-items: baseline;
+  padding-block: clamp(20px, 2.4vw, 30px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Column span helpers (desktop) */
+.col-1 { grid-column: span 1; }
+.col-2 { grid-column: span 2; }
+.col-3 { grid-column: span 3; }
+.col-4 { grid-column: span 4; }
+.col-5 { grid-column: span 5; }
+.col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; }
+.col-8 { grid-column: span 8; }
+.col-9 { grid-column: span 9; }
+.col-10 { grid-column: span 10; }
+.col-11 { grid-column: span 11; }
+.col-12 { grid-column: span 12; }
+
+/* Explicit start helpers */
+.start-1 { grid-column-start: 1; }
+.start-2 { grid-column-start: 2; }
+.start-3 { grid-column-start: 3; }
+.start-4 { grid-column-start: 4; }
+.start-5 { grid-column-start: 5; }
+.start-6 { grid-column-start: 6; }
+.start-7 { grid-column-start: 7; }
+.start-8 { grid-column-start: 8; }
+.start-9 { grid-column-start: 9; }
+
+/* Compact two-column list (e.g. AYEG member benefits) */
+.grid-2-compact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(24px, 4vw, 56px);
+  row-gap: 0;
+}
+
+/* ---------- Tablet Breakpoint (<= 960px) ---------- */
+
+@media (max-width: 960px) {
+  .section-head-meta {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+
+  .section-head-main,
+  .section-head-main-narrow {
+    grid-column: 1 / -1;
+  }
+
+  .col-md-6 {
+    grid-column: span 6;
+  }
+
+  .col-md-12 {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- Mobile Breakpoint (<= 640px) ---------- */
+/* Single column, full-width primary buttons */
+
+@media (max-width: 640px) {
+  .grid-12,
+  .grid-12-tight,
+  .section-head,
+  .row-item,
+  .grid-2-compact {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+  }
+
+  .grid-12 > *,
+  .grid-12-tight > *,
+  .section-head > *,
+  .row-item > * {
+    grid-column: 1 / -1;
+    grid-column-start: 1;
+  }
+
+  .section-head {
+    margin-bottom: 32px;
+  }
+}

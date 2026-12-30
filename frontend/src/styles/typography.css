@@ -1,0 +1,453 @@
+/* Type scale, dark-mode display shift, Hindi (Devanagari) rules, and migrated HTML prose styles */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+/* ---------- Display & Headline Scale (Fraunces 340 in light -> Geist 500 in dark) ---------- */
+
+.t-wordmark {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+}
+
+.t-hero {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(44px, 8.6vw, 140px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-section {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(40px, 5.4vw, 84px);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-feature {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(36px, 4.4vw, 68px);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-feature-wide {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(44px, 6vw, 96px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-lead {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(26px, 2.8vw, 40px);
+  line-height: 1.2;
+  letter-spacing: -0.021em;
+  font-optical-sizing: auto;
+}
+
+.t-inline-list {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(26px, 3.4vw, 54px);
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  font-optical-sizing: auto;
+}
+
+.t-timeline {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(26px, 2.6vw, 40px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-stat {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(110px, 19vw, 300px);
+  line-height: 0.82;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.t-closing {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(46px, 8.4vw, 136px);
+  max-width: 11em;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+.t-email {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: clamp(20px, 2.5vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -0.021em;
+  font-optical-sizing: auto;
+}
+
+/* ---------- Sans & Mono Scale ---------- */
+
+.t-list-title {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(17px, 1.6vw, 22px);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.t-intro {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.t-body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.t-body-list {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.t-nav {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.t-button {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.t-label {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.t-label-sm {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.t-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Emphasised Accent Words ---------- */
+
+.t-em,
+.t-hero em,
+.t-section em,
+.t-feature em,
+.t-feature-wide em,
+.t-lead em,
+.t-timeline em,
+.t-closing em {
+  font-style: var(--em-style);
+  color: var(--primary);
+}
+
+/* Hero dual-theme emphasis: "Nourishing" in light mode, "Calming" in dark mode */
+.hero-em-light {
+  font-style: italic;
+  color: var(--primary);
+}
+
+.hero-em-dark {
+  font-style: normal;
+  color: inherit;
+}
+
+/* ---------- Dark Mode Typography Shift ---------- */
+
+:root[data-theme="dark"] .t-wordmark,
+:root[data-theme="dark"] .t-hero,
+:root[data-theme="dark"] .t-section,
+:root[data-theme="dark"] .t-feature,
+:root[data-theme="dark"] .t-feature-wide,
+:root[data-theme="dark"] .t-timeline,
+:root[data-theme="dark"] .t-closing {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+:root[data-theme="dark"] .t-lead,
+:root[data-theme="dark"] .t-inline-list,
+:root[data-theme="dark"] .t-email {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+:root[data-theme="dark"] .t-stat {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 0.88;
+}
+
+:root[data-theme="dark"] .hero-em-light {
+  font-style: normal;
+  color: inherit;
+}
+
+:root[data-theme="dark"] .hero-em-dark {
+  font-style: normal;
+  color: var(--primary);
+}
+
+/* ---------- Mobile Adjustments (<= 640px) ---------- */
+
+@media (max-width: 640px) {
+  .t-wordmark {
+    font-size: 21px;
+  }
+
+  .t-hero {
+    font-size: clamp(48px, 13vw, 90px);
+  }
+
+  :root[data-theme="dark"] .t-hero {
+    font-size: clamp(44px, 12vw, 80px);
+  }
+}
+
+/* ---------- Hindi / Devanagari Typography (lang="hi") ---------- */
+/* Devanagari requires 0 letter-spacing so the shirorekha top bar never splits. */
+
+[lang="hi"] {
+  font-family: var(--font-sans-hi);
+  letter-spacing: 0;
+  line-height: 1.75;
+}
+
+[lang="hi"] h1,
+[lang="hi"] h2,
+[lang="hi"] h3,
+[lang="hi"] h4,
+[lang="hi"] .t-hero,
+[lang="hi"] .t-section,
+[lang="hi"] .t-feature,
+[lang="hi"] .t-feature-wide,
+[lang="hi"] .t-lead,
+[lang="hi"] .t-timeline,
+[lang="hi"] .t-closing {
+  font-family: var(--font-serif-hi);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
+:root[data-theme="dark"] [lang="hi"] h1,
+:root[data-theme="dark"] [lang="hi"] h2,
+:root[data-theme="dark"] [lang="hi"] h3,
+:root[data-theme="dark"] [lang="hi"] h4 {
+  font-family: var(--font-serif-hi);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
+/* ---------- Migrated HTML Content Prose (.prose) ---------- */
+
+.prose {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--foreground);
+  max-width: 72ch;
+}
+
+.prose[lang="hi"] {
+  font-family: var(--font-sans-hi);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.prose > * + * {
+  margin-top: 1.15em;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  letter-spacing: var(--tracking-display);
+  line-height: 1.12;
+  margin-top: 2em;
+  margin-bottom: 0.6em;
+  color: var(--foreground);
+}
+
+.prose h2 {
+  font-size: clamp(26px, 3vw, 40px);
+}
+
+.prose h3 {
+  font-size: clamp(21px, 2.2vw, 28px);
+}
+
+.prose h4 {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(17px, 1.6vw, 21px);
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.35em;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.prose ul {
+  list-style: disc;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li + li {
+  margin-top: 0.45em;
+}
+
+.prose ul ul,
+.prose ol ol {
+  margin-top: 0.45em;
+}
+
+.prose strong,
+.prose b {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.prose blockquote {
+  padding-left: 20px;
+  border-left: 2px solid var(--primary);
+  color: var(--muted-foreground);
+  font-style: italic;
+}
+
+.prose a {
+  color: var(--primary-text);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklch, var(--primary-text) 40%, transparent);
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+
+.prose a:hover {
+  text-decoration-color: var(--primary-text);
+}
+
+.prose img {
+  margin-block: 24px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.prose table {
+  width: 100%;
+  margin-block: 28px;
+  font-size: 15px;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.prose th,
+.prose td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose th {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted-foreground);
+  background-color: var(--secondary);
+}
+
+.prose tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

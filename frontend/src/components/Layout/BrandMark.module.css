@@ -1,0 +1,228 @@
+/* Modern sculpted brand emblem + two-tier editorial lockup (preserves original logo artwork) */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--foreground);
+  text-decoration: none;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(
+    145deg,
+    oklch(99% .004 88) 0%,
+    oklch(94.5% .012 85) 100%
+  );
+  border: 1px solid oklch(20% .004 80 / .14);
+  box-shadow:
+    inset 0 1px 0 oklch(100% 0 0 / .9),
+    0 1px 2px oklch(20% .004 80 / .08),
+    0 6px 16px -8px oklch(20% .004 80 / .22);
+  overflow: hidden;
+  transition:
+    transform var(--dur-arrow) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    box-shadow var(--dur-arrow) var(--ease);
+}
+
+/* Subtle diagonal glass sheen sweeping across the emblem on hover */
+.emblem::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    115deg,
+    transparent 38%,
+    oklch(100% 0 0 / .55) 50%,
+    transparent 62%
+  );
+  transform: translateX(-110%);
+  transition: transform 0.65s var(--ease);
+  pointer-events: none;
+}
+
+.brand:hover .emblem,
+.brand:focus-visible .emblem {
+  transform: translateY(-1px) scale(1.04);
+  border-color: color-mix(in oklch, var(--primary) 60%, transparent);
+  box-shadow:
+    inset 0 1px 0 oklch(100% 0 0 / .95),
+    0 0 0 3px color-mix(in oklch, var(--primary) 14%, transparent),
+    0 10px 20px -10px color-mix(in oklch, var(--primary) 55%, transparent);
+}
+
+.brand:hover .emblem::after,
+.brand:focus-visible .emblem::after {
+  transform: translateX(110%);
+}
+
+/* Blend removes the white JPEG rectangle cleanly into the ceramic badge */
+.logoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  filter: contrast(1.08) saturate(1.1);
+  transition: transform var(--dur-arrow) var(--ease);
+}
+
+.brand:hover .logoImg {
+  transform: scale(1.03);
+}
+
+/* ---------- Wordmark Lockup ---------- */
+
+.textStack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1;
+}
+
+.wordmarkRow {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.namePrimary {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  font-size: 22px;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  color: inherit;
+}
+
+.dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: var(--primary);
+  transform: translateY(-3px);
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+.brand:hover .dot {
+  transform: translateY(-3px) scale(1.35);
+}
+
+.nameRegion {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.brand:hover .nameRegion {
+  color: var(--primary-text);
+}
+
+.subline {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  opacity: 0.8;
+}
+
+/* ---------- Dark Mode & Inverted Footer Variant ---------- */
+
+:global(:root[data-theme="dark"]) .namePrimary {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+
+:global(:root[data-theme="dark"]) .emblem,
+.inverted .emblem {
+  background: linear-gradient(
+    145deg,
+    oklch(97.5% .006 88) 0%,
+    oklch(92% .012 84) 100%
+  );
+  border-color: oklch(100% 0 0 / .24);
+  box-shadow:
+    inset 0 1px 0 oklch(100% 0 0 / .85),
+    0 6px 18px -6px oklch(0% 0 0 / .65);
+}
+
+.inverted {
+  color: var(--footer-fg);
+}
+
+.inverted .dot {
+  background-color: var(--footer-accent);
+}
+
+.inverted .nameRegion,
+.inverted .subline {
+  color: var(--footer-muted);
+}
+
+.inverted:hover .nameRegion {
+  color: var(--footer-accent);
+}
+
+/* Larger lockup for Footer */
+.large .emblem {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  padding: 5px;
+}
+
+.large .namePrimary {
+  font-size: 25px;
+}
+
+@media (max-width: 640px) {
+  .emblem {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+  }
+
+  .namePrimary {
+    font-size: 19px;
+  }
+
+  .nameRegion {
+    font-size: 11px;
+  }
+
+  .subline {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emblem,
+  .emblem::after,
+  .logoImg,
+  .dot {
+    transition: none;
+  }
+
+  .brand:hover .emblem,
+  .brand:hover .logoImg,
+  .brand:hover .dot {
+    transform: none;
+  }
+}

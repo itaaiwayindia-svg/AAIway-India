@@ -1,0 +1,12 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+.env
+backend/.env
+backend/messages.jsonl
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.DS_Store

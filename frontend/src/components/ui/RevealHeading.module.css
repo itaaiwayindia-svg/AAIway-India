@@ -1,0 +1,44 @@
+/* Masked line-by-line headline reveal (0.9s rise from translateY(105%), 90ms stagger) */
+
+.heading {
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* Overflow mask with vertical breathing room so Fraunces descenders, italic overhang,
+   and Devanagari matras never clip while lines rise into view. */
+.lineMask {
+  display: block;
+  overflow: hidden;
+  padding-top: 0.12em;
+  padding-bottom: 0.16em;
+  padding-right: 0.05em;
+  margin-top: -0.12em;
+  margin-bottom: -0.16em;
+  margin-right: -0.05em;
+}
+
+.lineInner {
+  display: block;
+  will-change: transform;
+}
+
+/* Extra vertical clearance when rendering Hindi (Devanagari) headings */
+:global([lang="hi"]) .lineMask,
+.heading[lang="hi"] .lineMask {
+  padding-top: 0.2em;
+  padding-bottom: 0.22em;
+  margin-top: -0.2em;
+  margin-bottom: -0.22em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lineMask {
+    overflow: visible;
+  }
+
+  .lineInner {
+    transform: none !important;
+    will-change: auto;
+  }
+}

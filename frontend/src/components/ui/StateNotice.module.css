@@ -1,0 +1,61 @@
+/* Editorial loading, error, and empty state block */
+
+.box {
+  padding-block: clamp(56px, 8vw, 112px);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.kicker {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--primary-text);
+}
+
+.title {
+  margin-bottom: 16px;
+}
+
+.message {
+  max-width: 54ch;
+  color: var(--muted-foreground);
+}
+
+.actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.skeletonLine {
+  height: 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--secondary);
+  margin-top: 12px;
+  max-width: 48ch;
+  animation: pulse-soft 1.6s var(--ease) infinite;
+}
+
+.skeletonWide {
+  height: 44px;
+  max-width: 28ch;
+  margin-top: 0;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeletonLine {
+    animation: none;
+    opacity: 0.7;
+  }
+}

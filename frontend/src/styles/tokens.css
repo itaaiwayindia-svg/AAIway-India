@@ -1,0 +1,152 @@
+/* Design system tokens for AAIWay India (light & dark themes) */
+
+:root {
+  color-scheme: light;
+
+  /* Typography families */
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --font-serif-hi: "Noto Serif Devanagari", Georgia, serif;
+  --font-sans-hi: "Noto Sans Devanagari", "Geist", sans-serif;
+
+  /* Active display typography (switches in dark mode) */
+  --font-display: var(--font-serif);
+  --weight-display: 340;
+  --tracking-display: -0.035em;
+  --leading-display: 0.95;
+  --em-style: italic;
+
+  /* Palette: Light */
+  --background: oklch(95.5% .012 88);
+  --foreground: oklch(20% .004 80);
+  --card: oklch(97% .009 88);
+  --secondary: oklch(92.5% .014 88);
+  --muted: oklch(91.5% .013 88);
+  --muted-foreground: oklch(45% .012 80);
+  --surface-accent: oklch(90% .02 88);
+  --border: oklch(20% .004 80 / .18);
+  --border-strong: oklch(20% .004 80 / .7);
+
+  /* Accent (strictly terracotta / warm rust — no green anywhere) */
+  --primary: #C96442;        /* large headlines and italic words */
+  --primary-text: #9A4A2E;   /* small text and links */
+  --primary-fill: #D97757;   /* fills and button hover, with dark text */
+  --primary-fill-ink: oklch(17.5% .008 70);
+
+  /* Inverted footer & closing contact band */
+  --footer-bg: oklch(20% .004 80);
+  --footer-fg: oklch(95.5% .012 88);
+  --footer-muted: oklch(95.5% .012 88 / .68);
+  --footer-border: oklch(95.5% .012 88 / .18);
+  --footer-accent: #E8A080;
+
+  /* Physical theme switch */
+  --switch-track: oklch(86% .014 88);
+  --switch-thumb: oklch(98.5% .004 88);
+  --switch-ridge: oklch(70% .01 88);
+  --switch-shadow: 0 1px 1px oklch(20% 0 0 / .2), 0 4px 8px oklch(20% 0 0 / .16);
+  --track-shadow: inset 0 2px 4px oklch(20% 0 0 / .2), inset 0 -1px 0 oklch(100% 0 0 / .6);
+
+  /* Validation / status accents (warm neutral & deep rust, never green) */
+  --danger-text: #9E2F1E;
+  --danger-border: oklch(46% .15 28 / .55);
+
+  /* Film grain overlay */
+  --grain-opacity: 0.05;
+
+  /* Layout & grid */
+  --gutter: clamp(20px, 4vw, 64px);
+  --section-space: clamp(72px, 10vw, 160px);
+  --container-max: 1480px;
+  --grid-columns: 12;
+  --grid-gap: 24px;
+  --header-height: 76px;
+  --anchor-offset: 96px;
+
+  /* Geometry */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 9999px;
+
+  /* Buttons */
+  --btn-height: 52px;
+  --btn-px: 26px;
+  --btn-gap: 14px;
+
+  /* Motion */
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --ease-switch: cubic-bezier(.3, 1.4, .4, 1);
+  --ease-wipe: cubic-bezier(.7, 0, .2, 1);
+  --dur-fast: 0.25s;
+  --dur-arrow: 0.4s;
+  --dur-link: 0.5s;
+  --dur-switch: 0.55s;
+  --dur-page: 0.6s;
+  --dur-wipe: 0.75s;
+  --dur-reveal: 0.9s;
+  --dur-image: 1.2s;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-dropdown: 50;
+  --z-drawer: 60;
+  --z-lightbox: 80;
+  --z-grain: 90;
+  --z-skip: 100;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Dark mode typography shift */
+  --font-display: var(--font-sans);
+  --weight-display: 500;
+  --tracking-display: -0.05em;
+  --leading-display: 1;
+  --em-style: normal;
+
+  /* Palette: Dark */
+  --background: oklch(17.5% .008 70);
+  --foreground: oklch(92.5% .012 88);
+  --card: oklch(20% .009 70);
+  --secondary: oklch(21.5% .01 70);
+  --muted: oklch(23.5% .01 70);
+  --muted-foreground: oklch(70% .02 80);
+  --surface-accent: oklch(28% .02 60);
+  --border: oklch(92.5% .012 88 / .16);
+  --border-strong: oklch(92.5% .012 88 / .6);
+
+  --primary: #E8A080;
+  --primary-text: #E8A080;
+  --primary-fill: #E8A080;
+  --primary-fill-ink: oklch(14% .007 70);
+
+  --footer-bg: oklch(14% .007 70);
+  --footer-fg: oklch(92.5% .012 88);
+  --footer-muted: oklch(92.5% .012 88 / .68);
+  --footer-border: oklch(92.5% .012 88 / .16);
+  --footer-accent: #E8A080;
+
+  --switch-track: oklch(13% .006 70);
+  --switch-thumb: oklch(86% .02 80);
+  --switch-ridge: oklch(50% .015 80);
+  --switch-shadow: 0 1px 1px oklch(0% 0 0 / .5), 0 4px 8px oklch(0% 0 0 / .4);
+  --track-shadow: inset 0 2px 4px oklch(0% 0 0 / .6), inset 0 -1px 0 oklch(100% 0 0 / .08);
+
+  --danger-text: #F08A75;
+  --danger-border: oklch(72% .14 30 / .55);
+
+  --grain-opacity: 0.035;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+    --anchor-offset: 80px;
+    --grid-gap: 16px;
+  }
+}

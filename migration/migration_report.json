@@ -1,0 +1,3134 @@
+{
+  "generated_at": "2026-12-29T06:19:44.928453+00:00",
+  "mode": "from-local",
+  "summary": {
+    "pages_saved": 35,
+    "posts_saved": 12,
+    "pages_skipped": 17,
+    "images_saved_or_downloaded": 25,
+    "images_verified_on_disk": 105,
+    "images_invalid": 0,
+    "gallery_entries": 105,
+    "failures": 0,
+    "links_removed": 437,
+    "comments_removed": 411,
+    "hidden_blocks_removed": 0,
+    "content_flags": 9
+  },
+  "required_gallery_status": {
+    "blog-1.jpg": "/media/dcc3e58f-blog-1.jpg",
+    "blog-6.jpg": "/media/aef3e980-blog-6.jpg",
+    "blog-11.jpg": "/media/06423c27-blog-11.jpg",
+    "blog-14.jpg": "/media/42103e84-blog-14.jpg",
+    "blog-16.jpg": "/media/753b1eba-blog-16.jpg",
+    "blog-17.jpg": "/media/ff546354-blog-17.jpg"
+  },
+  "pages_saved": [
+    {
+      "slug": "home",
+      "path": "/",
+      "post": false,
+      "lang": "en",
+      "images": 5,
+      "chars": 12101
+    },
+    {
+      "slug": "privacy-policy",
+      "path": "/privacy-policy",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 2546
+    },
+    {
+      "slug": "about-2",
+      "path": "/about",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 4971
+    },
+    {
+      "slug": "contact-2",
+      "path": "/contact",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 187
+    },
+    {
+      "slug": "our-work",
+      "path": "/events/2020",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 1511
+    },
+    {
+      "slug": "mentorship",
+      "path": "/mentorship",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 995
+    },
+    {
+      "slug": "startup-funding",
+      "path": "/startup-funding",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 922
+    },
+    {
+      "slug": "mentors",
+      "path": "/mentors",
+      "post": false,
+      "lang": "en",
+      "images": 1,
+      "chars": 779
+    },
+    {
+      "slug": "startup-advisory-support",
+      "path": "/startup-advisory-support",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 963
+    },
+    {
+      "slug": "startup-marketing",
+      "path": "/startup-marketing",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 867
+    },
+    {
+      "slug": "social-entrepreneurs",
+      "path": "/social-entrepreneurs",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 2188
+    },
+    {
+      "slug": "services-2",
+      "path": "/what-we-do",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 4097
+    },
+    {
+      "slug": "happython-2021",
+      "path": "/events/2021",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 6894
+    },
+    {
+      "slug": "happython-2019",
+      "path": "/events/2019",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 970
+    },
+    {
+      "slug": "happython-2018",
+      "path": "/events/2018",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 3369
+    },
+    {
+      "slug": "happython-2022",
+      "path": "/events/2022",
+      "post": false,
+      "lang": "en",
+      "images": 1,
+      "chars": 1188
+    },
+    {
+      "slug": "happython-2023",
+      "path": "/events/2023",
+      "post": false,
+      "lang": "en",
+      "images": 7,
+      "chars": 2998
+    },
+    {
+      "slug": "happython-2024",
+      "path": "/events/2024",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 4028
+    },
+    {
+      "slug": "happython-2025",
+      "path": "/events/2025",
+      "post": false,
+      "lang": "en",
+      "images": 9,
+      "chars": 4043
+    },
+    {
+      "slug": "happython-2026-empowering-youth-to-build-nutrition-led-startups-for-a-healthier-society",
+      "path": "/events/2026",
+      "post": false,
+      "lang": "en",
+      "images": 8,
+      "chars": 3899
+    },
+    {
+      "slug": "happython-2027",
+      "path": "/events/2027",
+      "post": false,
+      "lang": "en",
+      "images": 4,
+      "chars": 6156
+    },
+    {
+      "slug": "terms-conditions",
+      "path": "/terms",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 3813
+    },
+    {
+      "slug": "refund-cancellation-policy",
+      "path": "/refund-policy",
+      "post": false,
+      "lang": "en",
+      "images": 0,
+      "chars": 1957
+    },
+    {
+      "slug": "work-discussion-in-the-office",
+      "path": "/blog/work-discussion-in-the-office",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 5318
+    },
+    {
+      "slug": "follow-your-dreams",
+      "path": "/blog/follow-your-dreams",
+      "post": true,
+      "lang": "en",
+      "images": 0,
+      "chars": 3834
+    },
+    {
+      "slug": "take-breaks-and-be-productive",
+      "path": "/blog/take-breaks-and-be-productive",
+      "post": true,
+      "lang": "en",
+      "images": 0,
+      "chars": 6139
+    },
+    {
+      "slug": "get-your-work-done",
+      "path": "/blog/get-your-work-done",
+      "post": true,
+      "lang": "en",
+      "images": 0,
+      "chars": 5645
+    },
+    {
+      "slug": "work-from-anywhere-anytime",
+      "path": "/blog/work-from-anywhere-anytime",
+      "post": true,
+      "lang": "en",
+      "images": 0,
+      "chars": 4256
+    },
+    {
+      "slug": "womens-empowerment",
+      "path": "/blog/womens-empowerment",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 691
+    },
+    {
+      "slug": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "path": "/blog/world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 739
+    },
+    {
+      "slug": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "path": "/blog/dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 1063
+    },
+    {
+      "slug": "happython-2021-raiseher-awards",
+      "path": "/blog/happython-2021-raiseher-awards",
+      "post": true,
+      "lang": "hi",
+      "images": 0,
+      "chars": 1551
+    },
+    {
+      "slug": "happython-2023-health-wellness-program-for-senior-citizens",
+      "path": "/blog/happython-2023-health-wellness-program-for-senior-citizens",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 1975
+    },
+    {
+      "slug": "happython-2025-diabetes-education",
+      "path": "/blog/happython-2025-diabetes-education",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 3210
+    },
+    {
+      "slug": "tips-diabetes-management-for-better-health",
+      "path": "/blog/tips-diabetes-management-for-better-health",
+      "post": true,
+      "lang": "en",
+      "images": 1,
+      "chars": 2535
+    }
+  ],
+  "pages_skipped": [
+    {
+      "slug": "sample-page",
+      "reason": "Default WordPress demo page"
+    },
+    {
+      "slug": "create-your-website-with-blocks",
+      "reason": "Placeholder stub page with spam"
+    },
+    {
+      "slug": "about",
+      "reason": "Superseded by about-2 (complete About + Team page)"
+    },
+    {
+      "slug": "contact",
+      "reason": "Broken raw WPForms JSON blob; superseded by contact-2"
+    },
+    {
+      "slug": "blog",
+      "reason": "Empty stub; superseded by blog-2"
+    },
+    {
+      "slug": "sample-page-2",
+      "reason": "Default WordPress demo page"
+    },
+    {
+      "slug": "services",
+      "reason": "Empty Events stub; rebuilt natively at /events"
+    },
+    {
+      "slug": "blog-2",
+      "reason": "Paginated listing page; rebuilt natively at /blog"
+    },
+    {
+      "slug": "registration-happython-2021",
+      "reason": "Mostly empty legacy registration stub"
+    },
+    {
+      "slug": "2025-01",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2024-12",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2023-06",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2022-02",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2021-09",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2021-08",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "2020-11",
+      "reason": "WordPress monthly archive page"
+    },
+    {
+      "slug": "blog-2-page-2",
+      "reason": "Paginated listing page; rebuilt natively at /blog"
+    }
+  ],
+  "tags_dropped": {},
+  "content_flags": [
+    {
+      "page": "mentors",
+      "match": "admin@ayeg.com",
+      "note": "Verify mentor email address"
+    },
+    {
+      "page": "happython-2025",
+      "match": "Pavx8v9YkG7sAPch8",
+      "note": "Happython 2025 event page form URL"
+    },
+    {
+      "page": "terms-conditions",
+      "match": "[Insert 80G Number]",
+      "note": "Unfilled 80G tax-exemption placeholder"
+    },
+    {
+      "page": "terms-conditions",
+      "match": "Retain the applicable sentence",
+      "note": "Unpublished editorial draft note"
+    },
+    {
+      "page": "refund-cancellation-policy",
+      "match": "aiaiindia.com",
+      "note": "Wrong third-party domain reference"
+    },
+    {
+      "page": "follow-your-dreams",
+      "match": "Nancy’s story",
+      "note": "Orphaned reference inside 2020 blog post"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "match": "Work-Fit",
+      "note": "Third-party brand name inside 2020 blog post"
+    },
+    {
+      "page": "happython-2025-diabetes-education",
+      "match": "aaiwayindia.com",
+      "note": "Mentions .com instead of .in"
+    },
+    {
+      "page": "happython-2025-diabetes-education",
+      "match": "yVmdaUa86RLDv8f79",
+      "note": "Alternate Happython 2025 form URL (differs from event page)"
+    }
+  ],
+  "images_invalid": [],
+  "failures": [],
+  "links_removed": [
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=650",
+      "text": "Read More…",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=421",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=71",
+      "text": "Join Today",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=71",
+      "text": "Join Our Global Team",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=556",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=529",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=560",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "home",
+      "href": "",
+      "text": "",
+      "reason": "dangerous_or_empty_scheme"
+    },
+    {
+      "page": "home",
+      "href": "",
+      "text": "",
+      "reason": "dangerous_or_empty_scheme"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentorship",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-funding",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "https://www.linkedin.com",
+      "text": "",
+      "reason": "disallowed_external_review_needed"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "mentors",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-advisory-support",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "startup-marketing",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "social-entrepreneurs",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=421",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=71",
+      "text": "Join Today",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=71",
+      "text": "Join Our Global Team",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=556",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=529",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=560",
+      "text": "Learn More",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "services-2",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2022",
+      "href": "https://www.harpersbazaar.com/culture/art-books-music/a839/david-hockney-interview-1211/",
+      "text": "once quipped",
+      "reason": "disallowed_external_review_needed"
+    },
+    {
+      "page": "happython-2023",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=718",
+      "text": "Register  Now",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "happython-2023",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=644",
+      "text": "",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "happython-2025",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=644",
+      "text": "",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "happython-2026-empowering-youth-to-build-nutrition-led-startups-for-a-healthier-society",
+      "href": "https://sad-chatterjee.87-106-235-29.plesk.page/?page_id=644",
+      "text": "",
+      "reason": "temporary_plesk_link"
+    },
+    {
+      "page": "refund-cancellation-policy",
+      "href": "https://aiaiindia.com/about-aiai/cancellation-returns-refund-policy/",
+      "text": "Refund and Cancellation Policy",
+      "reason": "disallowed_external_review_needed"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-discussion-in-the-office",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "follow-your-dreams",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "take-breaks-and-be-productive",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "get-your-work-done",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "work-from-anywhere-anytime",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "womens-empowerment",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "world-bank-women-account-for-66-of-the-worlds-working-hours",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "dr-susmita-mohanty-spaceship-designer-and-the-only-space-entrepreneur",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://telekiznumaralari.com",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.forumzevk.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://escort-models.mobi",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "escort ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "çankaya escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort bayan çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.eryamaneskortlar.com",
+      "text": "eryaman escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "escort bayan ankara",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://telekiznumaralari.com",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.hungthinh434.com",
+      "text": "kızılay escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.daidalosestate.com",
+      "text": "istanbul escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.degisiklink.com/",
+      "text": "ankara escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "ankara rus escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://telekiznumaralari.com",
+      "text": "escort çankaya",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://ankararus.net",
+      "text": "ankara escort bayan",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.istanbulruseskort.com",
+      "text": "istanbul rus Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.istanbulescortnet.com",
+      "text": "atasehir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.escortbayanvitrini.com",
+      "text": "beylikduzu Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.serverprobot.com",
+      "text": "Ankara Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.retrojordantrade.com",
+      "text": "malatya Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.pkwmusic.com",
+      "text": "kuşadası Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.bayanescortilayda.com",
+      "text": "gaziantep Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "http://www.izmirilanlari.com",
+      "text": "izmir Escort",
+      "reason": "removed_untrusted_spam_or_external"
+    },
+    {
+      "page": "happython-2021-raiseher-awards",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "happython-2023-health-wellness-program-for-senior-citizens",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "happython-2025-diabetes-education",
+      "href": "http://www.aaiwayindia.com",
+      "text": "www.aaiwayindia.com",
+      "reason": "disallowed_external_review_needed"
+    },
+    {
+      "page": "happython-2025-diabetes-education",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "tips-diabetes-management-for-better-health",
+      "href": "https://aaiwayindia.in/author/ayeg/",
+      "text": "ayeg",
+      "reason": "wp_system_path"
+    },
+    {
+      "page": "footer",
+      "href": "https://wordpress.org/",
+      "text": "WordPress",
+      "reason": "wp_theme_or_system_link"
+    },
+    {
+      "page": "footer",
+      "href": "https://bizbergthemes.com/",
+      "text": "Bizberg Themes",
+      "reason": "wp_theme_or_system_link"
+    }
+  ],
+  "allowed_external_links": [
+    {
+      "url": "http://ayeg.in/?page_id=541",
+      "label": "View Support Team",
+      "domain": "ayeg.in"
+    },
+    {
+      "url": "http://ayeg.in/?page_id=650",
+      "label": "ayeg.in",
+      "domain": "ayeg.in"
+    },
+    {
+      "url": "http://ayeg.in/?page_id=69",
+      "label": "About AYEG",
+      "domain": "ayeg.in"
+    },
+    {
+      "url": "http://ayeg.in/?page_id=718",
+      "label": "Register Now",
+      "domain": "ayeg.in"
+    },
+    {
+      "url": "http://ayeg.thesamay.in/contact-2/",
+      "label": "Enroll Today",
+      "domain": "ayeg.thesamay.in"
+    },
+    {
+      "url": "http://ayeg.thesamay.in/mentors/",
+      "label": "View Support Team",
+      "domain": "ayeg.thesamay.in"
+    },
+    {
+      "url": "http://ayeg.thesamay.in/social-entrepreneurs/",
+      "label": "Enroll Today",
+      "domain": "ayeg.thesamay.in"
+    },
+    {
+      "url": "http://samanvaya.org.in/",
+      "label": "samanvaya.org.in",
+      "domain": "samanvaya.org.in"
+    },
+    {
+      "url": "http://www.ayeg.in/",
+      "label": "www.ayeg.in",
+      "domain": "ayeg.in"
+    },
+    {
+      "url": "http://www.kalasangrah.in/",
+      "label": "kalasangrah.in",
+      "domain": "kalasangrah.in"
+    },
+    {
+      "url": "https://acuitology.com/",
+      "label": "acuitology.com",
+      "domain": "acuitology.com"
+    },
+    {
+      "url": "https://almanet.in/",
+      "label": "almanet.in",
+      "domain": "almanet.in"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUQ6dviO537zU7VVLm9WVuIWKkgzzWzngkIekJSVPvMLApgQ/viewform",
+      "label": "Register Now",
+      "domain": "docs.google.com"
+    },
+    {
+      "url": "https://forms.gle/Pavx8v9YkG7sAPch8",
+      "label": "Register  Now",
+      "domain": "forms.gle"
+    },
+    {
+      "url": "https://forms.gle/RDh5i6oRRcFfMB198",
+      "label": "Register  Now",
+      "domain": "forms.gle"
+    },
+    {
+      "url": "https://forms.gle/yVmdaUa86RLDv8f79",
+      "label": "https://forms.gle/yVmdaUa86RLDv8f79",
+      "domain": "forms.gle"
+    }
+  ]
+}

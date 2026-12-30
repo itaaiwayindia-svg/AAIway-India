@@ -1,0 +1,63 @@
+/* What We Do / Programs index & deep-dive sections */
+
+.hero {
+  padding-top: clamp(48px, 7vw, 96px);
+  padding-bottom: clamp(48px, 6vw, 84px);
+}
+
+.lead {
+  margin-top: 24px;
+  max-width: 56ch;
+  color: var(--muted-foreground);
+}
+
+.jumpBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.jumpPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--foreground);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.jumpPill:hover,
+.jumpPill:focus-visible {
+  border-color: var(--primary);
+  color: var(--primary-text);
+  background-color: var(--secondary);
+}
+
+.programBlock {
+  scroll-margin-top: var(--anchor-offset);
+}
+
+.programKicker {
+  display: block;
+  color: var(--primary-text);
+  margin-bottom: 10px;
+}
+
+.programSummary {
+  margin-top: 14px;
+  color: var(--muted-foreground);
+  max-width: 38ch;
+}
+
+.programMedia {
+  margin-top: 24px;
+}

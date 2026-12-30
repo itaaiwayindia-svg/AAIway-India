@@ -1,0 +1,58 @@
+/* Inverted editorial pre-footer contact band */
+
+.band {
+  background-color: var(--footer-bg);
+  color: var(--footer-fg);
+  border-top: 1px solid var(--footer-border);
+  padding-block: clamp(72px, 10vw, 144px);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kicker {
+  color: var(--footer-accent);
+}
+
+.heading {
+  color: var(--footer-fg);
+}
+
+.heading em {
+  color: var(--footer-accent);
+}
+
+.copy {
+  margin-top: 28px;
+  max-width: 48ch;
+  color: var(--footer-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 28px;
+  margin-top: 40px;
+}
+
+.secondaryLink {
+  color: var(--footer-fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .secondaryLink {
+    align-self: flex-start;
+  }
+}
