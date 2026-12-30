@@ -14,9 +14,8 @@
       "date": "January 27, 2025",
       "date_iso": "",
       "excerpt": "Happython 2027 : Healthy Living Nourishing the Body, Calming the Mind, Empowering Life! Happython-2027 : Healthy Living | Launching 1st January 2027 | Dedicated to the Loving…",
-      "featured_image": "/media/bc9241e3-10.png",
+      "featured_image": "/media/da58d5e2-slideer01.jpg",
       "images": [
-        "/media/bc9241e3-10.png",
         "/media/92bf2f12-ACT-NOW.png",
         "/media/da58d5e2-slideer01.jpg",
         "/media/a5b50cb8-Happython-2023.png",
@@ -1182,7 +1181,7 @@
       "format": "png",
       "bytes": 14209,
       "is_thumbnail": false,
-      "is_theme_junk": false
+      "is_theme_junk": true
     },
     {
       "src": "/media/c29c4ca5-Guarav-e1617423999665.jpeg",

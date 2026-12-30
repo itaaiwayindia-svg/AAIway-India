@@ -44,20 +44,9 @@ export function Home() {
 
   const requiredEntries = Object.entries(requiredGallery || {}).slice(0, 6);
   const heroImage =
-    firstImageOf(homePage) ||
-    requiredEntries[0]?.[1] ||
     firstImageOf(flagshipPage) ||
-    "";
-  const rawFlagshipImage =
-    firstImageOf(flagshipPage) ||
-    firstImageOf(flagshipFallback) ||
-    requiredEntries[1]?.[1] ||
-    "";
-  const flagshipImage =
-    rawFlagshipImage && rawFlagshipImage !== heroImage
-      ? rawFlagshipImage
-      : requiredEntries.find(([, s]) => s !== heroImage)?.[1] ||
-        rawFlagshipImage;
+    "/media/44184a74-image_574d4ecf-1024x576.jpg";
+  const flagshipImage = "/media/0a51b0c8-image_2a8dc4b5.jpg";
 
   const recentPosts = posts.slice(0, 3);
   const featuredEditions = HAPPYTHON_EDITIONS.slice(0, 5);
