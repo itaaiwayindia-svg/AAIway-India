@@ -95,29 +95,29 @@
 }
 
 /* Column span helpers (desktop) */
-.col-1 { grid-column: span 1; }
-.col-2 { grid-column: span 2; }
-.col-3 { grid-column: span 3; }
-.col-4 { grid-column: span 4; }
-.col-5 { grid-column: span 5; }
-.col-6 { grid-column: span 6; }
-.col-7 { grid-column: span 7; }
-.col-8 { grid-column: span 8; }
-.col-9 { grid-column: span 9; }
-.col-10 { grid-column: span 10; }
-.col-11 { grid-column: span 11; }
-.col-12 { grid-column: span 12; }
+.col-1 { grid-column: var(--col-start, auto) / span 1; }
+.col-2 { grid-column: var(--col-start, auto) / span 2; }
+.col-3 { grid-column: var(--col-start, auto) / span 3; }
+.col-4 { grid-column: var(--col-start, auto) / span 4; }
+.col-5 { grid-column: var(--col-start, auto) / span 5; }
+.col-6 { grid-column: var(--col-start, auto) / span 6; }
+.col-7 { grid-column: var(--col-start, auto) / span 7; }
+.col-8 { grid-column: var(--col-start, auto) / span 8; }
+.col-9 { grid-column: var(--col-start, auto) / span 9; }
+.col-10 { grid-column: var(--col-start, auto) / span 10; }
+.col-11 { grid-column: var(--col-start, auto) / span 11; }
+.col-12 { grid-column: var(--col-start, auto) / span 12; }
 
 /* Explicit start helpers */
-.start-1 { grid-column-start: 1; }
-.start-2 { grid-column-start: 2; }
-.start-3 { grid-column-start: 3; }
-.start-4 { grid-column-start: 4; }
-.start-5 { grid-column-start: 5; }
-.start-6 { grid-column-start: 6; }
-.start-7 { grid-column-start: 7; }
-.start-8 { grid-column-start: 8; }
-.start-9 { grid-column-start: 9; }
+.start-1 { --col-start: 1; }
+.start-2 { --col-start: 2; }
+.start-3 { --col-start: 3; }
+.start-4 { --col-start: 4; }
+.start-5 { --col-start: 5; }
+.start-6 { --col-start: 6; }
+.start-7 { --col-start: 7; }
+.start-8 { --col-start: 8; }
+.start-9 { --col-start: 9; }
 
 /* Compact two-column list (e.g. AYEG member benefits) */
 .grid-2-compact {

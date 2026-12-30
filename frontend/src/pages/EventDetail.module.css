@@ -68,3 +68,7 @@
     grid-template-columns: 1fr;
   }
 }
+.galleryGrid button {
+  width: 100%;
+  display: block;
+}

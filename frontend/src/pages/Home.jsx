@@ -44,15 +44,20 @@ export function Home() {
 
   const requiredEntries = Object.entries(requiredGallery || {}).slice(0, 6);
   const heroImage =
-    firstImageOf(flagshipPage) ||
     firstImageOf(homePage) ||
     requiredEntries[0]?.[1] ||
+    firstImageOf(flagshipPage) ||
     "";
-  const flagshipImage =
+  const rawFlagshipImage =
     firstImageOf(flagshipPage) ||
     firstImageOf(flagshipFallback) ||
     requiredEntries[1]?.[1] ||
     "";
+  const flagshipImage =
+    rawFlagshipImage && rawFlagshipImage !== heroImage
+      ? rawFlagshipImage
+      : requiredEntries.find(([, s]) => s !== heroImage)?.[1] ||
+        rawFlagshipImage;
 
   const recentPosts = posts.slice(0, 3);
   const featuredEditions = HAPPYTHON_EDITIONS.slice(0, 5);
