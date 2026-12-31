@@ -8,7 +8,7 @@ export const ORGANIZATION = {
   logo: "/media/d0ebaa98-cropped-aaiway-india-logo.jpg",
   flagshipYear: 2027,
   flagshipTitle: "Happython 2027: Healthy Living",
-  contactEmail: "info@aaiwayindia.in",
+  contactEmail: "it.aaiwayindia@gmail.com",
 };
 
 export const HOME_STATS = [

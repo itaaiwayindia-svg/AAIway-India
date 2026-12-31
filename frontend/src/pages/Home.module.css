@@ -1,199 +1,149 @@
-/* Home page editorial layout: hero, flagship band, metrics, programs, timeline, and stories */
+/* ---------- Tightened Section Spacing & Launch Hero ---------- */
 
 .hero {
-  padding-top: clamp(48px, 7vw, 96px);
-  padding-bottom: clamp(56px, 8vw, 112px);
+  padding-top: clamp(28px, 4vw, 52px);
+  padding-bottom: clamp(36px, 5vw, 64px);
 }
 
-.heroMeta {
+.compactSection {
+  padding-block: clamp(40px, 5.5vw, 76px);
+}
+
+.launchBadgeRow {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
-  margin-bottom: clamp(28px, 4vw, 48px);
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--border);
-}
-
-.heroKicker {
-  color: var(--primary-text);
-}
-
-.heroGrid {
-  margin-top: clamp(32px, 4.5vw, 56px);
-  align-items: end;
-}
-
-.heroCopy {
-  max-width: 48ch;
-  color: var(--muted-foreground);
-}
-
-.heroActions {
-  display: flex;
+  gap: 14px;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 24px;
-  margin-top: 28px;
+  margin-bottom: 18px;
 }
 
-.scrollCue {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  justify-self: end;
-}
-
-.heroVisual {
-  margin-top: clamp(36px, 5vw, 64px);
-}
-
-.captionRow {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 16px;
-  margin-top: 12px;
-}
-
-/* ---------- Flagship Happython 2027 Band ---------- */
-
-.flagshipCard {
-  padding: clamp(28px, 4vw, 52px);
-  background-color: var(--card);
-  border: 1px solid var(--border);
+.launchBadge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  background-color: var(--primary);
+  color: var(--background);
   border-radius: var(--radius-sm);
 }
 
-.flagshipCopy {
-  margin-top: 20px;
-  max-width: 52ch;
-  color: var(--muted-foreground);
+.launchSubtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(20px, 2.4vw, 30px);
+  line-height: 1.25;
+  color: var(--primary-text);
+  margin-top: 12px;
 }
 
-.flagshipActions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 24px;
-  margin-top: 32px;
+.launchGrid {
+  margin-top: clamp(20px, 3vw, 36px);
+  align-items: start;
 }
 
-/* ---------- Stats Row ---------- */
-
-.statCard {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border-strong);
+.tributeCard {
+  border-left: 3px solid var(--primary);
+  padding-left: 20px;
 }
 
-.statValue {
-  font-family: var(--font-display);
-  font-weight: var(--weight-display);
-  font-size: clamp(48px, 6vw, 88px);
-  line-height: 0.95;
-  letter-spacing: var(--tracking-display);
+.philosophyCol {
+  justify-self: end;
+  width: 100%;
+}
+
+.philosophyCard {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 22px;
+}
+
+.quoteBox {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background-color: var(--secondary);
+  border-radius: var(--radius-sm);
+}
+
+.quoteBox blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 18px;
   color: var(--foreground);
+  margin: 0;
 }
 
-.statSuffix {
-  color: var(--primary);
-}
-
-.statDetail {
-  font-size: 14px;
-  line-height: 1.55;
-  color: var(--muted-foreground);
-  max-width: 30ch;
-}
-
-/* ---------- Interactive Editorial Rows (Programs & Editions) ---------- */
-
-.rowLink {
+.quoteBox cite {
   display: block;
-  color: inherit;
-}
-
-.rowSummary {
-  color: var(--muted-foreground);
-  font-size: 15px;
-  line-height: 1.55;
-}
-
-.rowArrow {
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 8px;
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--primary-text);
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
-/* ---------- Featured Stories ---------- */
+.pillarsSection {
+  margin-top: clamp(32px, 5vw, 56px);
+  padding-top: clamp(28px, 4vw, 48px);
+  border-top: 1px solid var(--border);
+}
 
-.storyCard {
+.pillarCard {
+  padding: 22px;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  height: 100%;
+  gap: 10px;
+  transition: border-color var(--dur-fast) var(--ease);
 }
 
-.storyMeta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+.pillarCard:hover {
+  border-color: var(--primary);
 }
 
-.storyTitle {
-  color: var(--foreground);
-  transition: color var(--dur-fast) var(--ease);
-}
-
-.storyCard:hover .storyTitle {
+.pillarNum {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   color: var(--primary-text);
 }
 
-.storyExcerpt {
-  font-size: 15px;
-  line-height: 1.55;
-  color: var(--muted-foreground);
+.participationCard {
+  margin-top: clamp(24px, 4vw, 40px);
+  padding: clamp(20px, 3vw, 36px);
+  background-color: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
 }
 
-/* ---------- Required Gallery Strip ---------- */
-
-.galleryStrip {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 16px;
+.newYearWish {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--primary-text);
+  margin-top: 12px;
+  font-weight: 500;
 }
 
-.sectionFooterAction {
-  margin-top: 36px;
+.participateActions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 @media (max-width: 960px) {
-  .scrollCue {
+  .launchGrid {
+    gap: 20px;
+  }
+  .philosophyCol {
     justify-self: start;
   }
-
-  .galleryStrip {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 640px) {
-  .galleryStrip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .rowArrow {
-    justify-content: flex-start;
+  .participateActions {
+    margin-top: 14px;
   }
 }

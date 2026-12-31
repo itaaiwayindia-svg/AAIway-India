@@ -4,7 +4,6 @@ import { useDocumentMeta } from "../hooks/useDocumentMeta";
 import {
   HAPPYTHON_EDITIONS,
   HOME_STATS,
-  ORGANIZATION,
   WHAT_WE_DO_PROGRAMS,
   detectLang,
   extractText,
@@ -29,38 +28,31 @@ function firstImageOf(record) {
 }
 
 export function Home() {
-  const { posts, requiredGallery, getPage, getEventPage } = useSiteData();
+  const { posts, requiredGallery, getEventPage } = useSiteData();
 
   useDocumentMeta({
     title: "AAIWay India — Happython 2027: Healthy Living",
     description:
-      "AAIWay India and AAIWay Young Entrepreneurs Group (AYEG), Indore — empowering youth and communities through mentorship, social ventures, and Happython 2027: Healthy Living.",
+      "Launching Happython 2027: Healthy Living on 1st January in loving memory of Aai. Guided by 'Atta Deep Bhava' (Be Your Own Light) — nurturing mindful nutrition, mental peace, and community wellness.",
     canonicalPath: "/",
   });
 
-  const homePage = getPage("home");
   const flagshipPage = getEventPage(2027);
-  const flagshipFallback = getEventPage(2026);
-
-  const requiredEntries = Object.entries(requiredGallery || {}).slice(0, 6);
-  const heroImage =
-    firstImageOf(flagshipPage) ||
-    "/media/44184a74-image_574d4ecf-1024x576.jpg";
   const flagshipImage = "/media/0a51b0c8-image_2a8dc4b5.jpg";
-
+  const requiredEntries = Object.entries(requiredGallery || {}).slice(0, 6);
   const recentPosts = posts.slice(0, 3);
   const featuredEditions = HAPPYTHON_EDITIONS.slice(0, 5);
 
   return (
     <PageTransition>
-      {/* 01 · Hero */}
+      {/* 01 · Flagship 1st January Launch Hero */}
       <section className={`section section-first ${styles.hero}`}>
         <div className="container">
-          <div className={styles.heroMeta}>
-            <span className={`t-label ${styles.heroKicker}`}>
-              {ORGANIZATION.youthWing}
+          <div className={styles.launchBadgeRow}>
+            <span className={styles.launchBadge}>1ST JANUARY 2027 LAUNCH</span>
+            <span className="t-label">
+              10th Annual Edition &middot; Aai&rsquo;s Birthday Tribute
             </span>
-            <span className="t-label">{ORGANIZATION.city}</span>
           </div>
 
           <RevealHeading
@@ -69,66 +61,171 @@ export function Home() {
             className="t-hero"
             lines={[
               <>
-                <span className="hero-em-light">Nourishing</span> ideas,
+                <span className="hero-em-light">Launching Happython 2027</span>:
               </>,
               <>
-                <span className="hero-em-dark">calming</span> communities.
+                <span className="hero-em-dark">Healthy Living</span>.
               </>,
             ]}
           />
 
-          <div className={`grid-12 ${styles.heroGrid}`}>
+          <p className={styles.launchSubtitle}>
+            Nourishing the Body, Calming the Mind, Empowering Life
+          </p>
+
+          <div className={`grid-12 ${styles.launchGrid}`}>
             <div className="col-7">
-              <p className={`t-intro ${styles.heroCopy}`}>
-                AAIWay India nurtures young entrepreneurs, grassroots mentors,
-                and community-first wellness initiatives from Indore—leading
-                into our flagship edition,{" "}
-                <strong>Happython 2027: Healthy Living</strong>.
-              </p>
+              <div className={styles.tributeCard}>
+                <p className="t-lead">
+                  On <strong>1st January 2027</strong>, as we celebrate Aai&rsquo;s
+                  birthday, we honor her loving memory by turning her lifelong
+                  values into action. Guided by the timeless wisdom of{" "}
+                  <em>&ldquo;Atta Deep Bhava&rdquo;</em> (Be Your Own Light),
+                  AAIWay India is proud to announce our 10th edition annual
+                  movement: <strong>Happython 2027 &ndash; Healthy Living</strong>.
+                </p>
+                <p
+                  className="t-body"
+                  style={{ marginTop: "14px", color: "var(--muted-foreground)" }}
+                >
+                  Aai always taught us that true progress and service to society
+                  begin with a healthy body and a peaceful mind. Throughout 2027,
+                  we invite families, students, professionals, and senior
+                  citizens to join us in building simple, sustainable habits.
+                </p>
+              </div>
 
               <div className={styles.heroActions}>
-                <Button to="/events/2027">Explore Happython 2027</Button>
-                <Button to="/what-we-do" variant="secondary">
-                  What We Do
+                <Button to="/events/2027">Explore the 2027 Roadmap</Button>
+                <Button to="/contact" variant="secondary">
+                  Register / Partner
                 </Button>
               </div>
             </div>
 
-            <div className={`col-5 ${styles.scrollCue}`}>
-              <span className="t-label">Scroll to explore</span>
-              <span className="scroll-cue-track" aria-hidden="true">
-                <span className="scroll-cue-bar" />
-              </span>
+            <div className={`col-5 ${styles.philosophyCol}`}>
+              <div className={styles.philosophyCard}>
+                <span className="t-label" style={{ color: "var(--primary-text)" }}>
+                  In Dedication
+                </span>
+                <h4 className="t-list-title" style={{ marginTop: "6px" }}>
+                  Aai&rsquo;s Birthday Tribute
+                </h4>
+                <div className={styles.quoteBox}>
+                  <blockquote>&ldquo;Atta Deep Bhava&rdquo;</blockquote>
+                  <cite>&mdash; Be Your Own Light</cite>
+                </div>
+                <p
+                  className="t-body"
+                  style={{
+                    fontSize: "14px",
+                    marginTop: "10px",
+                    color: "var(--muted-foreground)",
+                  }}
+                >
+                  Honoring her memory by cultivating wellness, mindfulness, and
+                  grassroots community impact.
+                </p>
+              </div>
             </div>
           </div>
 
+          {/* Hero Launch Visual */}
           <div className={styles.heroVisual}>
             <SmartImage
-              src={heroImage}
-              fallbackSrc={requiredEntries[0]?.[1]}
-              alt="AAIWay India community and Happython showcase"
-              label="Happython Community Showcase"
+              src="/media/happython-2027-launch.jpg"
+              alt="Happython 2027: Healthy Living community launch gathering in Indore"
+              label="Happython 2027: Healthy Living Community Launch"
               ratio="16 / 9"
               priority
             />
             <div className={styles.captionRow}>
               <span className="t-label-sm">
-                01 / AAIWay India &amp; AYEG Archive
+                1st January 2027 &middot; Community launch gathering honoring Aai&rsquo;s birthday
               </span>
               <span className="t-label-sm">
-                Annual Happython Cycles &middot; 2018&ndash;2027
+                Guided by &ldquo;Atta Deep Bhava&rdquo; (Be Your Own Light)
               </span>
+            </div>
+          </div>
+
+          {/* The Three Core Pillars */}
+          <div className={styles.pillarsSection}>
+            <div className="section-head">
+              <div className="section-head-meta">
+                <span className="t-label">01 / Three Core Pillars</span>
+              </div>
+              <div className="section-head-main">
+                <h2 className="t-section">
+                  Building simple, <em>sustainable</em> habits throughout 2027.
+                </h2>
+              </div>
+            </div>
+
+            <div className="grid-12">
+              <div className={`col-4 ${styles.pillarCard}`}>
+                <span className={styles.pillarNum}>01 / AHARA</span>
+                <h3 className="t-list-title">Mindful Nutrition</h3>
+                <p className="t-body">
+                  Embracing wholesome Indian superfoods, millets, and balanced
+                  everyday eating.
+                </p>
+              </div>
+
+              <div className={`col-4 ${styles.pillarCard}`}>
+                <span className={styles.pillarNum}>02 / DHYANA</span>
+                <h3 className="t-list-title">Meditation &amp; Mental Peace</h3>
+                <p className="t-body">
+                  Practicing daily breathwork and mindfulness for inner calm.
+                </p>
+              </div>
+
+              <div className={`col-4 ${styles.pillarCard}`}>
+                <span className={styles.pillarNum}>03 / SWASTHYA</span>
+                <h3 className="t-list-title">Holistic Wellness</h3>
+                <p className="t-body">
+                  Encouraging active living, preventive health, and community
+                  well-being.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Participation Callout */}
+          <div className={styles.participationCard}>
+            <div className="grid-12" style={{ alignItems: "center" }}>
+              <div className="col-8">
+                <span className="t-label" style={{ color: "var(--primary-text)" }}>
+                  Join the 2027 Movement
+                </span>
+                <p className="t-lead" style={{ marginTop: "6px" }}>
+                  Whether you join our free wellness sessions, take part in our
+                  21-day habit challenges, volunteer your expertise, or
+                  contribute a small token toward our community drives, every
+                  step keeps Aai&rsquo;s light shining bright.
+                </p>
+                <p className={styles.newYearWish}>
+                  Wishing everyone a healthy, peaceful, and purposeful New Year
+                  2027!
+                </p>
+              </div>
+              <div className={`col-4 ${styles.participateActions}`}>
+                <Button to="/events/2027">View 2027 Roadmap</Button>
+                <Link to="/contact" className="link-sweep t-button">
+                  Volunteer &amp; Support
+                </Link>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 02 · Flagship Spotlight: Happython 2027 */}
-      <section className="section">
+      {/* 02 · Flagship Spotlight Context */}
+      <section className={styles.compactSection}>
         <div className="container">
           <div className="section-head">
             <div className="section-head-meta">
-              <span className="t-label">01 / Flagship 2027</span>
+              <span className="t-label">02 / Flagship Initiative</span>
             </div>
             <div className="section-head-main">
               <RevealHeading
@@ -136,9 +233,9 @@ export function Home() {
                 className="t-section"
                 lines={[
                   <>
-                    Happython <em>2027</em>:
+                    Turning ideas into <em>healthy</em>
                   </>,
-                  "Healthy Living.",
+                  "community ventures.",
                 ]}
               />
             </div>
@@ -147,21 +244,18 @@ export function Home() {
           <div className={styles.flagshipCard}>
             <div className="grid-12" style={{ alignItems: "center" }}>
               <div className="col-6">
-                <span
-                  className="t-label"
-                  style={{ color: "var(--primary-text)" }}
-                >
-                  Upcoming Edition &middot; Indore
+                <span className="t-label" style={{ color: "var(--primary-text)" }}>
+                  Indore &middot; 10th Milestone Edition
                 </span>
                 <p
                   className={`t-lead ${styles.flagshipCopy}`}
                   style={{ color: "var(--foreground)" }}
                 >
-                  Turning everyday health, preventive nutrition, and mindful
-                  living into actionable youth-led ventures.
+                  Empowering everyday health, preventive nutrition, and mindful
+                  living through youth-led local initiatives.
                 </p>
                 <p className={`t-body ${styles.flagshipCopy}`}>
-                  {extractText(flagshipPage).slice(0, 260) ||
+                  {extractText(flagshipPage).slice(0, 240) ||
                     "Happython 2027 brings together students, founders, clinicians, and civic mentors to co-create practical solutions for healthier households and resilient local communities."}
                 </p>
                 <div className={styles.flagshipActions}>
@@ -189,7 +283,7 @@ export function Home() {
       <AyegShowcase />
 
       {/* 04 · Numbers / Impact */}
-      <section className="section section-tight">
+      <section className={styles.compactSection}>
         <div className="container">
           <div className="grid-12">
             {HOME_STATS.map((stat) => (
@@ -209,11 +303,11 @@ export function Home() {
       </section>
 
       {/* 05 · What We Do */}
-      <section className="section">
+      <section className={styles.compactSection}>
         <div className="container">
           <div className="section-head">
             <div className="section-head-meta">
-              <span className="t-label">02 / Capabilities</span>
+              <span className="t-label">03 / Capabilities</span>
             </div>
             <div className="section-head-main">
               <RevealHeading
@@ -262,11 +356,11 @@ export function Home() {
       </section>
 
       {/* 06 · Happython Timeline Preview */}
-      <section className="section">
+      <section className={styles.compactSection}>
         <div className="container">
           <div className="section-head">
             <div className="section-head-meta">
-              <span className="t-label">03 / Archive</span>
+              <span className="t-label">04 / Archive</span>
             </div>
             <div className="section-head-main">
               <RevealHeading
@@ -317,11 +411,11 @@ export function Home() {
 
       {/* 07 · Stories & Blog */}
       {recentPosts.length > 0 && (
-        <section className="section">
+        <section className={styles.compactSection}>
           <div className="container">
             <div className="section-head">
               <div className="section-head-meta">
-                <span className="t-label">04 / Journal</span>
+                <span className="t-label">05 / Journal</span>
               </div>
               <div className="section-head-main">
                 <RevealHeading
@@ -388,11 +482,11 @@ export function Home() {
 
       {/* 08 · Community Gallery Preview */}
       {requiredEntries.length > 0 && (
-        <section className="section section-tight">
+        <section className={styles.compactSection}>
           <div className="container">
             <div className="section-head">
               <div className="section-head-meta">
-                <span className="t-label">05 / Moments</span>
+                <span className="t-label">06 / Moments</span>
               </div>
               <div className="section-head-main">
                 <RevealHeading
