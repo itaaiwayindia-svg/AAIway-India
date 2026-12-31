@@ -11,7 +11,7 @@
 
 .launchGrid {
   margin-top: 0;
-  align-items: start;
+  align-items: center;
   row-gap: 24px;
 }
 
@@ -77,25 +77,24 @@
   opacity: 0.9;
 }
 
-/* ---------- Right Column: Poster + Dedication Block Stacked ---------- */
+/* ---------- Right Column: Expanded Tribute Poster ---------- */
 
 .philosophyCol {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 16px;
+  justify-content: flex-end;
+  align-items: center;
   width: 100%;
 }
 
 .tributePosterFrame {
   margin: 0;
   width: 100%;
-  max-width: 390px;
-  padding: 8px;
+  max-width: 480px;
+  padding: 10px;
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  box-shadow: 0 10px 28px oklch(20% 0.01 60 / 0.08);
+  box-shadow: 0 12px 32px oklch(20% 0.01 60 / 0.09);
 }
 
 .tributePosterImg {
@@ -103,76 +102,6 @@
   width: 100%;
   height: auto;
   border-radius: 1px;
-}
-
-.philosophyCard {
-  width: 100%;
-  max-width: 390px;
-  background-color: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 20px;
-}
-
-.tributeDate {
-  font-size: 13px;
-  color: var(--muted-foreground);
-  margin-top: 4px;
-}
-
-.quoteBox {
-  margin-top: 12px;
-  padding: 12px 14px;
-  background-color: var(--secondary);
-  border-radius: var(--radius-sm);
-}
-
-.quoteBox blockquote {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 18px;
-  color: var(--foreground);
-  margin: 0;
-}
-
-.quoteBox cite {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--primary-text);
-  margin-top: 4px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.tributeSignoff {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border);
-}
-
-.signoffName {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--foreground);
-}
-
-.signoffRole {
-  font-size: 13px;
-  color: var(--muted-foreground);
-}
-
-.signoffPhone {
-  color: var(--primary-text);
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.signoffPhone:hover {
-  text-decoration: underline;
 }
 
 /* ---------- Hero Visual Banner ---------- */
@@ -364,14 +293,13 @@
 
 @media (max-width: 960px) {
   .philosophyCol {
-    align-items: center;
+    justify-content: center;
   }
 
-  .tributePosterFrame,
-  .philosophyCard {
-    max-width: 360px;
+  .tributePosterFrame {
+    max-width: 420px;
   }
-
+  
   .participateActions {
     margin-top: 14px;
   }
