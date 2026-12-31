@@ -89,7 +89,7 @@
 .tributePosterFrame {
   margin: 0;
   width: 100%;
-  max-width: 480px;
+  max-width: 520px;
   padding: 10px;
   background-color: var(--card);
   border: 1px solid var(--border);
