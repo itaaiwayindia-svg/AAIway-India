@@ -147,3 +147,69 @@
     margin-top: 14px;
   }
 }
+/* ---------- Tighter Spacing Around 02 Flagship & AYEG + Tribute Sign-off ---------- */
+
+.hero {
+  padding-top: clamp(24px, 3.5vw, 44px);
+  padding-bottom: clamp(24px, 3vw, 40px);
+}
+
+.compactSection {
+  padding-block: clamp(28px, 3.5vw, 48px);
+}
+
+.tributeDate {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  margin-top: 4px;
+}
+
+.tributeSignoff {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.signoffName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.signoffRole {
+  font-size: 13px;
+  color: var(--muted-foreground);
+}
+
+.signoffPhone {
+  color: var(--primary-text);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signoffPhone:hover {
+  text-decoration: underline;
+}
+
+.externalBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--btn-height);
+  padding: 0 var(--btn-px);
+  background-color: var(--primary-fill);
+  color: var(--primary-fill-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+
+.externalBtn:hover {
+  opacity: 0.9;
+}

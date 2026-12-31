@@ -8,7 +8,7 @@
   color: var(--footer-fg);
   border-top: 1px solid color-mix(in oklch, var(--footer-accent) 26%, transparent);
   border-bottom: 1px solid color-mix(in oklch, var(--footer-accent) 26%, transparent);
-  padding-block: clamp(52px, 6.5vw, 92px);
+  padding-block: clamp(36px, 4.5vw, 60px);
 }
 
 /* Soft warm ambient highlight */

@@ -17,6 +17,8 @@ import SmartImage from "../components/ui/SmartImage";
 import AyegShowcase from "../components/sections/AyegShowcase";
 import styles from "./Home.module.css";
 
+const REGISTER_FORM_URL = "https://forms.gle/1pocQaRaKkYZ5xLV7";
+
 function firstImageOf(record) {
   if (!record) return "";
   if (record.featured_image) return record.featured_image;
@@ -38,7 +40,8 @@ export function Home() {
   });
 
   const flagshipPage = getEventPage(2027);
-  const flagshipImage = "/media/0a51b0c8-image_2a8dc4b5.jpg";
+  const topHeroImage = "/media/44184a74-image_574d4ecf-1024x576.jpg";
+  const launchEventImage = "/media/happython-2027-launch.jpg";
   const requiredEntries = Object.entries(requiredGallery || {}).slice(0, 6);
   const recentPosts = posts.slice(0, 3);
   const featuredEditions = HAPPYTHON_EDITIONS.slice(0, 5);
@@ -96,9 +99,16 @@ export function Home() {
               </div>
 
               <div className={styles.heroActions}>
-                <Button to="/events/2027">Explore the 2027 Roadmap</Button>
-                <Button to="/contact" variant="secondary">
-                  Register / Partner
+                <a
+                  href={REGISTER_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.externalBtn}
+                >
+                  Register Now &rarr;
+                </a>
+                <Button to="/events/2027" variant="secondary">
+                  Explore 2027 Roadmap
                 </Button>
               </div>
             </div>
@@ -106,42 +116,44 @@ export function Home() {
             <div className={`col-5 ${styles.philosophyCol}`}>
               <div className={styles.philosophyCard}>
                 <span className="t-label" style={{ color: "var(--primary-text)" }}>
-                  In Dedication
+                  In Dedication &middot; 1st January
                 </span>
                 <h4 className="t-list-title" style={{ marginTop: "6px" }}>
-                  Aai&rsquo;s Birthday Tribute
+                  Dedicated to the Loving Memory of Aai
                 </h4>
+                <p className={styles.tributeDate}>On her Birthday &mdash; 1st January</p>
                 <div className={styles.quoteBox}>
                   <blockquote>&ldquo;Atta Deep Bhava&rdquo;</blockquote>
                   <cite>&mdash; Be Your Own Light</cite>
                 </div>
-                <p
-                  className="t-body"
-                  style={{
-                    fontSize: "14px",
-                    marginTop: "10px",
-                    color: "var(--muted-foreground)",
-                  }}
-                >
-                  Honoring her memory by cultivating wellness, mindfulness, and
-                  grassroots community impact.
-                </p>
+                <div className={styles.tributeSignoff}>
+                  <span className="t-label-sm">With Gratitude</span>
+                  <strong className={styles.signoffName}>
+                    Yeshwant Maheshram
+                  </strong>
+                  <span className={styles.signoffRole}>
+                    Co-founder, AAIWay India &middot;{" "}
+                    <a href="tel:+917898622813" className={styles.signoffPhone}>
+                      +91 7898622813
+                    </a>
+                  </span>
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Hero Launch Visual */}
+          {/* Hero Visual: Happython 2027 Banner on Top */}
           <div className={styles.heroVisual}>
             <SmartImage
-              src="/media/happython-2027-launch.jpg"
-              alt="Happython 2027: Healthy Living community launch gathering in Indore"
-              label="Happython 2027: Healthy Living Community Launch"
+              src={topHeroImage}
+              alt="Happython 2027: Healthy Living — AAIWay India"
+              label="Happython 2027: Healthy Living"
               ratio="16 / 9"
               priority
             />
             <div className={styles.captionRow}>
               <span className="t-label-sm">
-                1st January 2027 &middot; Community launch gathering honoring Aai&rsquo;s birthday
+                Happython 2027: Healthy Living &middot; 10th Annual Edition
               </span>
               <span className="t-label-sm">
                 Guided by &ldquo;Atta Deep Bhava&rdquo; (Be Your Own Light)
@@ -210,7 +222,14 @@ export function Home() {
                 </p>
               </div>
               <div className={`col-4 ${styles.participateActions}`}>
-                <Button to="/events/2027">View 2027 Roadmap</Button>
+                <a
+                  href={REGISTER_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.externalBtn}
+                >
+                  Register for Happython 2027 &rarr;
+                </a>
                 <Link to="/contact" className="link-sweep t-button">
                   Volunteer &amp; Support
                 </Link>
@@ -220,7 +239,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* 02 · Flagship Spotlight Context */}
+      {/* 02 · Flagship Spotlight: 1st January 2027 Launch Event */}
       <section className={styles.compactSection}>
         <div className="container">
           <div className="section-head">
@@ -245,7 +264,7 @@ export function Home() {
             <div className="grid-12" style={{ alignItems: "center" }}>
               <div className="col-6">
                 <span className="t-label" style={{ color: "var(--primary-text)" }}>
-                  Indore &middot; 10th Milestone Edition
+                  1st January 2027 Launch &middot; Indore
                 </span>
                 <p
                   className={`t-lead ${styles.flagshipCopy}`}
@@ -260,17 +279,22 @@ export function Home() {
                 </p>
                 <div className={styles.flagshipActions}>
                   <Button to="/events/2027">Read 2027 Program</Button>
-                  <Link to="/contact" className="link-sweep t-button">
+                  <a
+                    href={REGISTER_FORM_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="link-sweep t-button"
+                  >
                     Register interest / partner
-                  </Link>
+                  </a>
                 </div>
               </div>
 
               <div className="col-6">
                 <SmartImage
-                  src={flagshipImage}
-                  alt="Happython 2027 Healthy Living"
-                  label="Happython 2027: Healthy Living"
+                  src={launchEventImage}
+                  alt="1st January 2027 Happython Launch Celebration"
+                  label="1st January 2027 Launch Celebration"
                   ratio="4 / 3"
                 />
               </div>
