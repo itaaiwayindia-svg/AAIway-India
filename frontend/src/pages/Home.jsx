@@ -51,33 +51,33 @@ export function Home() {
       {/* 01 · Flagship 1st January Launch Hero */}
       <section className={`section section-first ${styles.hero}`}>
         <div className="container">
-          <div className={styles.launchBadgeRow}>
-            <span className={styles.launchBadge}>1ST JANUARY 2027 LAUNCH</span>
-            <span className="t-label">
-              10th Annual Edition &middot; Aai&rsquo;s Birthday Tribute
-            </span>
-          </div>
-
-          <RevealHeading
-            as="h1"
-            immediate
-            className="t-hero"
-            lines={[
-              <>
-                <span className="hero-em-light">Launching Happython 2027</span>:
-              </>,
-              <>
-                <span className="hero-em-dark">Healthy Living</span>.
-              </>,
-            ]}
-          />
-
-          <p className={styles.launchSubtitle}>
-            Nourishing the Body, Calming the Mind, Empowering Life
-          </p>
-
           <div className={`grid-12 ${styles.launchGrid}`}>
             <div className="col-7">
+              <div className={styles.launchBadgeRow}>
+                <span className={styles.launchBadge}>1ST JANUARY 2027 LAUNCH</span>
+                <span className="t-label">
+                  10th Annual Edition &middot; Aai&rsquo;s Birthday Tribute
+                </span>
+              </div>
+
+              <RevealHeading
+                as="h1"
+                immediate
+                className="t-hero"
+                lines={[
+                  <>
+                    <span className="hero-em-light">Launching Happython 2027</span>:
+                  </>,
+                  <>
+                    <span className="hero-em-dark">Healthy Living</span>.
+                  </>,
+                ]}
+              />
+
+              <p className={styles.launchSubtitle}>
+                Nourishing the Body, Calming the Mind, Empowering Life
+              </p>
+
               <div className={styles.tributeCard}>
                 <p className="t-lead">
                   On <strong>1st January 2027</strong>, as we celebrate Aai&rsquo;s
@@ -117,39 +117,13 @@ export function Home() {
               <figure className={styles.tributePosterFrame}>
                 <img
                   src="/media/aai-tribute-poster.jpg"
-                  alt="Dedicated to the Loving Memory of Aai — On her Birthday, 1st January. Atta Deep Bhava (Be Your Own Light). With Gratitude, Yeshwant Maheshram, Co-founder, AAIWay India."
+                  alt="Dedicated to the Loving Memory of Aai — On her Birthday, 1st January"
                   className={styles.tributePosterImg}
                   loading="eager"
                 />
               </figure>
-              <div className={styles.tributeDetails}>
-                <span className="t-label" style={{ color: "var(--primary-text)" }}>
-                  In Dedication &middot; 1st January
-                </span>
-                <h4 className="t-list-title" style={{ marginTop: "6px" }}>
-                  Dedicated to the Loving Memory of Aai
-                </h4>
-                <p className={styles.tributeDate}>On her Birthday &mdash; 1st January</p>
-                <div className={styles.quoteBox}>
-                  <blockquote>&ldquo;Atta Deep Bhava&rdquo;</blockquote>
-                  <cite>&mdash; Be Your Own Light</cite>
-                </div>
-                <div className={styles.tributeSignoff}>
-                  <span className="t-label-sm">With Gratitude</span>
-                  <strong className={styles.signoffName}>
-                    Yeshwant Maheshram
-                  </strong>
-                  <span className={styles.signoffRole}>
-                    Co-founder, AAIWay India &middot;{" "}
-                    <a href="tel:+917898622813" className={styles.signoffPhone}>
-                      +91 7898622813
-                    </a>
-                  </span>
-                </div>
-              </div>
             </div>
           </div>
-
           {/* Hero Visual: Happython 2027 Banner on Top */}
           <div className={styles.heroVisual}>
             <SmartImage
