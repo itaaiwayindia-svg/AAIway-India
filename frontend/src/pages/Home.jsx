@@ -114,7 +114,15 @@ export function Home() {
             </div>
 
             <div className={`col-5 ${styles.philosophyCol}`}>
-              <div className={styles.philosophyCard}>
+              <figure className={styles.tributePosterFrame}>
+                <img
+                  src="/media/aai-tribute-poster.jpg"
+                  alt="Dedicated to the Loving Memory of Aai — On her Birthday, 1st January. Atta Deep Bhava (Be Your Own Light). With Gratitude, Yeshwant Maheshram, Co-founder, AAIWay India."
+                  className={styles.tributePosterImg}
+                  loading="eager"
+                />
+              </figure>
+              <div className={styles.tributeDetails}>
                 <span className="t-label" style={{ color: "var(--primary-text)" }}>
                   In Dedication &middot; 1st January
                 </span>
